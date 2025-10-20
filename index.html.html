@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng 20/10 ❤️</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS để trang trí */
+
+        /* 0. Reset cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 1. Toàn bộ trang */
+        body {
+            /* Font chữ chính cho toàn trang */
+            font-family: 'Quicksand', sans-serif;
+            
+            /* Nền màu gradient hồng-cam nhẹ nhàng */
+            background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+            
+            /* Căn giữa toàn bộ nội dung */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Chiều cao tối thiểu bằng chiều cao màn hình */
+            
+            /* Ẩn thanh cuộn ngang nếu có */
+            overflow: hidden; 
+        }
+
+        /* 2. Khung chứa nội dung chính */
+        .container {
+            background-color: #ffffff; /* Nền trắng */
+            border-radius: 20px; /* Bo góc */
+            
+            /* Đổ bóng mềm mại */
+            box-shadow: 0 10px 30px rgba(217, 0, 108, 0.15);
+            
+            /* Căn giữa nội dung bên trong */
+            text-align: center;
+            
+            /* Khoảng đệm bên trong */
+            padding: 40px 50px;
+            
+            /* Chiều rộng tối đa */
+            max-width: 550px;
+            
+            /* Khoảng cách lề (phòng khi màn hình nhỏ) */
+            margin: 20px;
+            
+            /* Hiệu ứng xuất hiện */
+            animation: fadeIn 1.5s ease-in-out;
+            
+            /* Vị trí tương đối để giữ nội dung bên trên hiệu ứng */
+            position: relative;
+            z-index: 10;
+        }
+
+        /* 3. Hình ảnh bó hoa */
+        .flower-img {
+            width: 150px; /* Kích thước ảnh */
+            height: auto;
+            margin-bottom: 20px; /* Khoảng cách với tiêu đề */
+            animation: bounceIn 1s ease 0.5s both; /* Hiệu ứng nảy vào */
+        }
+
+        /* 4. Tiêu đề chính "Chúc Mừng Ngày 20/10" */
+        h1 {
+            /* Sử dụng font "Dancing Script" đã import */
+            font-family: 'Dancing Script', cursive;
+            
+            /* Màu hồng đậm chủ đạo */
+            color: #d9006c; 
+            font-size: 3.5rem; /* Cỡ chữ lớn */
+            margin-bottom: 15px; /* Khoảng cách với lời chúc */
+        }
+
+        /* 5. Đoạn văn lời chúc */
+        p {
+            font-size: 1.1rem; /* Cỡ chữ dễ đọc */
+            line-height: 1.7; /* Giãn dòng */
+            color: #555; /* Màu chữ xám đậm */
+            font-weight: 400;
+        }
+
+        /* 6. Chữ ký "From..." */
+        .signature {
+            margin-top: 30px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            font-style: italic;
+            color: #e85a9b; /* Màu hồng nhạt hơn */
+        }
+
+        /* 7. Định nghĩa các hiệu ứng (Keyframes) */
+        
+        /* Hiệu ứng mờ dần và trượt lên (cho container) */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hiệu ứng nảy vào (cho ảnh) */
+        @keyframes bounceIn {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            60% {
+                transform: scale(1.1);
+                opacity: 1;
+            }
+            80% {
+                transform: scale(0.95);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        /* 8. CSS cho hiệu ứng trái tim rơi (phần JavaScript) */
+        .heart {
+            position: fixed; /* Vị trí cố định trên màn hình */
+            top: -10vh; /* Bắt đầu từ bên trên màn hình */
+            font-size: 1.5rem;
+            
+            /* Hiệu ứng rơi */
+            animation-name: fall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            
+            user-select: none; /* Không thể chọn trái tim */
+            z-index: 1; /* Nằm dưới container (z-index: 10) */
+        }
+
+        /* Hiệu ứng rơi và xoay */
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://i.postimg.cc/0yjzHsDs/Meme-meo-tang-hoa-4-33eea46670-1.jpg">
+        
+        <h1>Chúc Mừng Ngày 20/10</h1>
+        
+        <p>
+            Nhân ngày Phụ nữ Việt Nam 20/10, xin gửi lời chúc tốt đẹp nhất đến một nửa tuyệt vời của thế giới! <br>
+            Chúc các bạn nữ luôn rạng rỡ, hạnh phúc, xinh đẹp và ngập tràn yêu thương.
+        </p>
+        
+        <p class="signature">
+            - From [Gh Vg] -
+        </p>
+    </div>
+
+    <script>
+        // Hàm tạo một trái tim
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            
+            // Nội dung là emoji trái tim (có thể đổi thành 🌸, 💖, ✨)
+            heart.innerText = '🌸'; 
+            
+            // Vị trí xuất hiện ngẫu nhiên theo chiều ngang
+            heart.style.left = Math.random() * 100 + 'vw';
+            
+            // Kích thước ngẫu nhiên
+            heart.style.fontSize = Math.random() * 1 + 1 + 'rem'; // từ 1rem đến 2rem
+            
+            // Độ mờ ngẫu nhiên
+            heart.style.opacity = Math.random() * 0.5 + 0.5; // từ 0.5 đến 1.0
+            
+            // Thời gian rơi ngẫu nhiên
+            heart.style.animationDuration = Math.random() * 3 + 4 + 's'; // từ 4s đến 7s
+            
+            // Thêm trái tim vào trang
+            document.body.appendChild(heart);
+            
+            // Xóa trái tim sau khi nó rơi xong (thời gian = animationDuration + 1s)
+            setTimeout(() => {
+                heart.remove();
+            }, 7000); // 7000ms = 7s (lớn hơn thời gian rơi tối đa)
+        }
+
+        // Cứ 300ms (0.3 giây) thì gọi hàm tạo 1 trái tim
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
